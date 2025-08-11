@@ -1,9 +1,11 @@
 import React from "react";
 
-function Boton (props) {
+function Boton ( {nombre, numero="por defecto"} ) {
     return(
-        
-        <button>{props.numero}</button>
+        <>
+            <button>{numero}-{nombre}</button>
+        </>
+
     )
 };
 
